@@ -52,25 +52,6 @@ In NetPractice, you are given **broken networks** and your mission is to fix the
 
 ---
 
-## 🖼️ Visual Examples from My Practice
-
-📸 **1. Routing Table Configuration**
-
-![Routing Table](assets/routing-table.png)
-
-📸 **2. Sample Network Topology**
-
-![Sample Network](assets/sample-network.png)
-
-📸 **3. Network with Switch and Router**
-
-![Switch and Router](assets/network-switch-router.png)
-
-📸 **4. Full Big Network**
-
-![Big Network](assets/full-network.png)
-
-> All of these screenshots are from my personal exercises inside NetPractice.
 
 ---
 
